@@ -1,0 +1,14 @@
+{
+  "name": "survey-validator",
+  "version": "1.0.0",
+  "description": "Валідатор даних для системи онлайн-опитувальника (ЛР ЯТПЗ, Ковальчук М.М., ІСТ-22-1)",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint src/ tests/ --max-warnings=0",
+    "build": "node -e \"require('./src/surveyValidator'); console.log('Build: OK')\""
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.57.0"
+  }
+}
